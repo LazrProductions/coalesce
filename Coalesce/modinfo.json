@@ -1,0 +1,14 @@
+{
+    "$schema": "https://moddbcdn.vintagestory.at/schema/modinfo.latest.json",
+    "type": "Code",
+    "modid": "coalesce",
+    "name": "Coalesce",
+    "authors": [
+        "LazrProductions"
+    ],
+    "description": "A Vintage Story mod that adds more interactivity to traders.",
+    "version": "1.0.0",
+    "dependencies": {
+        "game": "1.21.0"
+    }
+}
